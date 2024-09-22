@@ -24,6 +24,9 @@ ENV	VNC_PASS="CHANGE_IT" \
 	LANGUAGE=en_US.UTF-8 \
 	LC_ALL=C.UTF-8 \
 	TZ="Asia/Kolkata"
+#PULSE SERVER
+	ENV	PULSE_SERVER=unix:/run/pulse/native \
+	PULSE_COOKIE=/tmp/pulse-cookie	
 
 COPY assets/ /
 
