@@ -9,6 +9,8 @@ services:
       - VNC_SHARED=${VNC_SHARED-false}
       - VNC_RESOLUTION=${VNC_RESOLUTION-1280x720}
       - PORT=8080
+    # - SINGLETON_CLEANUP=true # default, set to false to revert to default behaviour
+    # - USERAGENT="" # adds --user-agent="$USERAGENT" flag only if string is set
     image: vital987/chrome-novnc:latest
     ports:
       - "${HOST_PORT-8080}:8080/tcp"
