@@ -1,1 +1,0 @@
-if $SINGLETON_CLEANUP; then rm -f $HOME/.config/chromium/{SingletonLock,SingletonCookie} ; fi && if [ -z $USERAGENT ]; then chromium --no-sandbox --test-type --disable-dev-shm-usage --disable-gpu --start-maximized ; else chromium --no-snadboy --test-type --disable-dev-shm-usage --disable-gpu --start-maximized --user-agent="$USERAGENT"; fi
