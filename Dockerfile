@@ -23,7 +23,11 @@ ENV	VNC_PASS="CHANGE_IT" \
 	LANG=en_US.UTF-8 \
 	LANGUAGE=en_US.UTF-8 \
 	LC_ALL=C.UTF-8 \
-	TZ="Asia/Kolkata"
+	TZ="Asia/Kolkata" \
+#Singleton Cleanup
+	SINGLETON_CLEANUP=true \
+#Custom Useragent, use browser default if empty
+	USERAGENT=""
 
 COPY assets/ /
 
